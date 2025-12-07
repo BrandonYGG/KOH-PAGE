@@ -1,15 +1,8 @@
-'use client';
-
 import Link from "next/link";
 import { HardHat, Twitter, Facebook, Linkedin } from "lucide-react";
-import { useEffect, useState } from "react";
 
 export default function Footer() {
-  const [year, setYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  const year = new Date().getFullYear();
 
   return (
     <footer className="bg-secondary text-secondary-foreground py-8">
@@ -45,7 +38,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t mt-8 pt-6 text-center text-sm text-muted-foreground">
-           <p>&copy; {year || new Date().getFullYear()} Construcciones Avanzadas KOH. Todos los derechos reservados.</p>
+           <p>&copy; {year} Construcciones Avanzadas KOH. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>
