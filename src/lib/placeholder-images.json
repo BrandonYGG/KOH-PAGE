@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A modern building under construction at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1599707254554-027aeb4deacd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfHx8fDE3NjUwNTQxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction site"
+    },
+    {
+      "id": "about-us",
+      "description": "A construction manager reviewing blueprints on site.",
+      "imageUrl": "https://images.unsplash.com/photo-1761877676992-0c232a7920f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb25zdHJ1Y3Rpb24lMjBwbGFubmluZ3xlbnwwfHx8fDE3NjUwNzEyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction planning"
+    },
+    {
+      "id": "service-residential",
+      "description": "A beautiful modern residential house.",
+      "imageUrl": "https://images.unsplash.com/photo-1670589953882-b94c9cb380f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3NjQ5ODMzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern house"
+    },
+    {
+      "id": "service-commercial",
+      "description": "The exterior of a modern commercial office building.",
+      "imageUrl": "https://images.unsplash.com/photo-1550510537-64a36484eae2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvZmZpY2UlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjUwNTk4Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office building"
+    },
+    {
+      "id": "service-renovation",
+      "description": "A newly renovated kitchen with modern appliances.",
+      "imageUrl": "https://images.unsplash.com/photo-1601760561441-16420502c7e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwcmVub3ZhdGlvbnxlbnwwfHx8fDE3NjUwMzU5NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen renovation"
+    },
+    {
+      "id": "project-1",
+      "description": "Interior of a spacious, modern living room.",
+      "imageUrl": "https://images.unsplash.com/photo-1600210492493-0946911123ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjQ5OTg4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "project-2",
+      "description": "Exterior facade of a large residential complex.",
+      "imageUrl": "https://images.unsplash.com/photo-1594484208280-efa00f96fc21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjQ5ODMyODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment building"
+    },
+    {
+      "id": "project-3",
+      "description": "A stylishly designed commercial retail space.",
+      "imageUrl": "https://images.unsplash.com/photo-1546213290-e1b492ab3eee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXRhaWwlMjBzdG9yZXxlbnwwfHx8fDE3NjUwMjc0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retail store"
+    },
+    {
+      "id": "project-4",
+      "description": "A bird's eye view of a completed construction project.",
+      "imageUrl": "https://images.unsplash.com/photo-1623428454599-0b106ed85f67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkcm9uZSUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NjUwNzEyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone construction"
+    },
+    {
+      "id": "project-5",
+      "description": "Detail shot of architectural elements of a building.",
+      "imageUrl": "https://images.unsplash.com/photo-1656081635010-2e2636b61c6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcmNoaXRlY3R1cmFsJTIwZGV0YWlsfGVufDB8fHx8MTc2NTAzMzU0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architectural detail"
+    },
+    {
+      "id": "contact-map",
+      "description": "A map showing the location of the company.",
+      "imageUrl": "https://images.unsplash.com/photo-1446776899648-aa78eefe8ed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2NDk2NzAxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
