@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'scontent-lax3-2.xx.fbcdn.net',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i.postimg.cc',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
