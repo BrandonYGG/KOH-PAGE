@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { HardHat } from "lucide-react";
-import { FaFacebookF, FaInstagram, FaWhatsapp, FaLinkedinIn } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaWhatsapp, FaTiktok } from 'react-icons/fa';
 import { MdOutlineMail } from "react-icons/md";
 
 export default function Footer() {
@@ -36,8 +36,8 @@ export default function Footer() {
               <Link href="#" aria-label="Facebook" className="text-muted-foreground hover:text-primary" prefetch={false}><FaFacebookF className="h-6 w-6" /></Link>
               <Link href="#" aria-label="Instagram" className="text-muted-foreground hover:text-primary" prefetch={false}><FaInstagram className="h-6 w-6" /></Link>
               <Link href="#" aria-label="WhatsApp" className="text-muted-foreground hover:text-primary" prefetch={false}><FaWhatsapp className="h-6 w-6" /></Link>
+              <Link href="#" aria-label="TikTok" className="text-muted-foreground hover:text-primary" prefetch={false}><FaTiktok className="h-6 w-6" /></Link>
               <Link href="mailto:contacto@koh.com" aria-label="Email" className="text-muted-foreground hover:text-primary" prefetch={false}><MdOutlineMail className="h-6 w-6" /></Link>
-              <Link href="#" aria-label="LinkedIn" className="text-muted-foreground hover:text-primary" prefetch={false}><FaLinkedinIn className="h-6 w-6" /></Link>
             </div>
           </div>
         </div>
