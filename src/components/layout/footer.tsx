@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaWhatsapp, FaTiktok } from 'react-icons/fa';
-import { MdOutlineMail } from "react-icons/md";
+import { SiGmail } from 'react-icons/si';
 import Image from "next/image";
 
 export default function Footer() {
@@ -39,10 +39,10 @@ export default function Footer() {
               <Link href="#" aria-label="TikTok" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaTiktok className="h-6 w-6 text-black" /></Link>
             </div>
             <div className="flex items-center gap-2 mt-4">
-               <MdOutlineMail className="h-6 w-6 text-[#D44638]" />
-               <a href="mailto:contacto@koh.com" className="text-sm hover:text-primary">contacto@koh.com</a>
+              <Link href="mailto:contacto@koh.com" aria-label="Gmail" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}>
+                <SiGmail className="h-6 w-6 text-[#D44638]" />
+              </Link>
             </div>
-            
           </div>
         </div>
         <div className="border-t mt-8 pt-6 text-center text-sm text-muted-foreground">
