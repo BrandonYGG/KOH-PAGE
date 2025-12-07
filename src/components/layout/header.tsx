@@ -24,10 +24,12 @@ const Header: FC = () => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
-    
+
     window.addEventListener('scroll', handleScroll);
-    handleScroll(); // Check scroll position on mount
     
+    // Call handler right away to check initial position
+    handleScroll();
+
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   
