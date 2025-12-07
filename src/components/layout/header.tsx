@@ -22,14 +22,17 @@ const Header: FC = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      const scrolled = window.scrollY > 10;
+      setIsScrolled(scrolled);
     };
 
+    // Add listener only on the client-side
     window.addEventListener('scroll', handleScroll);
-    
-    // Call handler right away to check initial position
+
+    // Initial check
     handleScroll();
 
+    // Cleanup listener on component unmount
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   
