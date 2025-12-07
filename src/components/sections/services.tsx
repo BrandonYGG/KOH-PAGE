@@ -1,7 +1,6 @@
-import Image from 'next/image';
+
 import { Home, Building, Wrench } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const services = [
   {
@@ -38,21 +37,9 @@ export default function Services() {
         </div>
         <div className="grid md:grid-cols-3 gap-8">
           {services.map((service, index) => {
-            const serviceImage = PlaceHolderImages.find(p => p.id === service.imageId);
             const Icon = service.icon;
             return (
               <Card key={index} className="flex flex-col overflow-hidden shadow-lg transform transition-transform duration-300 hover:-translate-y-2">
-                {serviceImage && (
-                  <div className="relative h-48 w-full">
-                    <Image
-                      src={serviceImage.imageUrl}
-                      alt={serviceImage.description}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={serviceImage.imageHint}
-                    />
-                  </div>
-                )}
                 <CardHeader className="flex-row items-center gap-4">
                   <div className="bg-primary text-primary-foreground p-3 rounded-md">
                     <Icon className="w-6 h-6" />

@@ -1,11 +1,7 @@
-import Image from 'next/image';
+
 import { Phone, Mail, MapPin } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Contact() {
-  const mapImage = PlaceHolderImages.find(p => p.id === 'contact-map');
-
   return (
     <section id="contact" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
@@ -17,7 +13,7 @@ export default function Contact() {
             Estamos listos para escuchar sobre tu próximo proyecto. ¡Hablemos!
           </p>
         </div>
-        <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div className="max-w-lg mx-auto">
           <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="bg-primary text-primary-foreground p-3 rounded-md mt-1">
@@ -55,21 +51,6 @@ export default function Contact() {
                 </p>
               </div>
             </div>
-          </div>
-          <div className="relative h-96 w-full">
-            {mapImage && (
-              <Card className="overflow-hidden h-full shadow-lg rounded-lg">
-                <CardContent className="p-0 h-full">
-                  <Image
-                    src={mapImage.imageUrl}
-                    alt={mapImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={mapImage.imageHint}
-                  />
-                </CardContent>
-              </Card>
-            )}
           </div>
         </div>
       </div>

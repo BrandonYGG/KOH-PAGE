@@ -1,24 +1,11 @@
-import Image from 'next/image';
+
 import Link from 'next/link';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { ChevronRight } from 'lucide-react';
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
-
   return (
-    <section className="relative h-[80dvh] w-full flex items-center justify-center text-center text-white">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
-        />
-      )}
+    <section className="relative h-[80dvh] w-full flex items-center justify-center text-center text-white bg-primary">
       <div className="absolute inset-0 bg-primary/70" />
       <div className="relative z-10 px-4 flex flex-col items-center">
         <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight animate-fade-in-up">
