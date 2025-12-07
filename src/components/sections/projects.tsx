@@ -3,7 +3,13 @@
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { projects } from '@/lib/projects-data';
-import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog';
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from '@/components/ui/dialog';
 import { ZoomIn } from 'lucide-react';
 
 export default function Projects() {
@@ -46,6 +52,9 @@ export default function Projects() {
                 </div>
               </DialogTrigger>
               <DialogContent className="max-w-4xl p-2">
+                <DialogHeader>
+                  <DialogTitle className="sr-only">{project.title}</DialogTitle>
+                </DialogHeader>
                 <Image
                   src={project.afterImageUrl}
                   alt={`Proyecto terminado - ${project.title}`}
