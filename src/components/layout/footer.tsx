@@ -15,7 +15,7 @@ const TikTokIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 
 export default function Footer() {
-  const year = new Date().getFullYear();
+  const year = 2024;
 
   return (
     <footer className="bg-secondary text-secondary-foreground py-8">
