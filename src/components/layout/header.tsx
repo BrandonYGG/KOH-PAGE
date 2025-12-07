@@ -26,6 +26,7 @@ const Header: FC = () => {
       setIsScrolled(window.scrollY > 10);
     };
     
+    // Set initial state after mount
     handleScroll();
     
     window.addEventListener('scroll', handleScroll);
@@ -36,14 +37,14 @@ const Header: FC = () => {
     <header
       className={cn(
         'sticky top-0 z-50 w-full transition-all duration-300',
-        isScrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
+        isScrolled === null ? 'bg-transparent' : isScrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="#" className="flex items-center gap-2" prefetch={false}>
           <HardHat className="h-8 w-8 text-primary" />
           <span className="text-xl font-bold font-headline text-primary">
-            Construcciones KOH
+            Construcciones Avanzadas KOH
           </span>
         </Link>
         <nav className="hidden md:flex items-center gap-6">
@@ -76,7 +77,7 @@ const Header: FC = () => {
                 >
                   <HardHat className="h-8 w-8 text-primary" />
                   <span className="text-xl font-bold font-headline">
-                    Construcciones KOH
+                    Construcciones Avanzadas KOH
                   </span>
                 </Link>
                 <nav className="flex flex-col gap-4">

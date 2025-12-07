@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { HardHat, Twitter, Facebook, Linkedin } from "lucide-react";
 
@@ -12,7 +13,7 @@ export default function Footer() {
             <Link href="#" className="flex items-center gap-2 mb-4" prefetch={false}>
               <HardHat className="h-8 w-8 text-primary" />
               <span className="text-xl font-bold font-headline text-primary">
-                Construcciones KOH
+                Construcciones Avanzadas KOH
               </span>
             </Link>
             <p className="text-sm text-muted-foreground">
