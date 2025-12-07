@@ -33,11 +33,11 @@ export default function Footer() {
           <div className="flex flex-col items-start md:items-end">
             <h4 className="font-headline text-lg font-semibold mb-4">Síguenos</h4>
             <div className="flex space-x-4">
-              <Link href="#" aria-label="Facebook" className="text-muted-foreground hover:text-primary" prefetch={false}><FaFacebookF className="h-6 w-6" /></Link>
-              <Link href="#" aria-label="Instagram" className="text-muted-foreground hover:text-primary" prefetch={false}><FaInstagram className="h-6 w-6" /></Link>
-              <Link href="#" aria-label="WhatsApp" className="text-muted-foreground hover:text-primary" prefetch={false}><FaWhatsapp className="h-6 w-6" /></Link>
-              <Link href="#" aria-label="TikTok" className="text-muted-foreground hover:text-primary" prefetch={false}><FaTiktok className="h-6 w-6" /></Link>
-              <Link href="mailto:contacto@koh.com" aria-label="Email" className="text-muted-foreground hover:text-primary" prefetch={false}><MdOutlineMail className="h-6 w-6" /></Link>
+              <Link href="#" aria-label="Facebook" className="text-muted-foreground hover:opacity-80" prefetch={false}><FaFacebookF className="h-6 w-6 text-[#1877F2]" /></Link>
+              <Link href="#" aria-label="Instagram" className="text-muted-foreground hover:opacity-80" prefetch={false}><FaInstagram className="h-6 w-6 text-[#E1306C]" /></Link>
+              <Link href="#" aria-label="WhatsApp" className="text-muted-foreground hover:opacity-80" prefetch={false}><FaWhatsapp className="h-6 w-6 text-[#25D366]" /></Link>
+              <Link href="#" aria-label="TikTok" className="text-muted-foreground hover:opacity-80" prefetch={false}><FaTiktok className="h-6 w-6 text-[#000000]" /></Link>
+              <Link href="mailto:contacto@koh.com" aria-label="Email" className="text-muted-foreground hover:opacity-80" prefetch={false}><MdOutlineMail className="h-6 w-6 text-[#D44638]" /></Link>
             </div>
           </div>
         </div>
