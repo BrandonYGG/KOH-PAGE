@@ -18,26 +18,32 @@ const navLinks = [
 ];
 
 const Header: FC = () => {
-  const [isScrolled, setIsScrolled] = useState<boolean | null>(null);
+  const [isScrolled, setIsScrolled] = useState<boolean>(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [hasMounted, setHasMounted] = useState(false);
 
   useEffect(() => {
+    setHasMounted(true);
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
     
-    // Set initial state after mount
+    window.addEventListener('scroll', handleScroll);
     handleScroll();
     
-    window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+  
+  const headerClasses = hasMounted ? 
+    isScrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
+    : 'bg-transparent';
+
 
   return (
     <header
       className={cn(
         'sticky top-0 z-50 w-full transition-all duration-300',
-        isScrolled === null ? 'bg-transparent' : isScrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
+        headerClasses
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
