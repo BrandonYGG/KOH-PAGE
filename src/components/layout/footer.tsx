@@ -1,18 +1,7 @@
 import Link from "next/link";
-import { FaFacebookF, FaInstagram, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaWhatsapp, FaTiktok } from 'react-icons/fa';
 import { MdOutlineMail } from "react-icons/md";
 import Image from "next/image";
-
-const TikTokIcon = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 288 512"
-    {...props}
-  >
-    <path d="M288 80.2v83.5c-16.1-2.4-32.9-3.7-50.1-3.7-65.4 0-118.5 53.1-118.5 118.5v233.5H1.4V80.2h117.1v233.5c0-21.3 17.3-38.6 38.6-38.6 21.3 0 38.6 17.3 38.6 38.6V80.2H288z" />
-  </svg>
-);
-
 
 export default function Footer() {
   const year = 2024;
@@ -47,7 +36,7 @@ export default function Footer() {
               <Link href="#" aria-label="Facebook" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaFacebookF className="h-6 w-6 text-[#1877F2]" /></Link>
               <Link href="#" aria-label="Instagram" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaInstagram className="h-6 w-6 text-[#E1306C]" /></Link>
               <Link href="#" aria-label="WhatsApp" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaWhatsapp className="h-6 w-6 text-[#25D366]" /></Link>
-              <Link href="#" aria-label="TikTok" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><TikTokIcon className="h-6 w-6 text-black" /></Link>
+              <Link href="#" aria-label="TikTok" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaTiktok className="h-6 w-6 text-black" /></Link>
               <Link href="mailto:contacto@koh.com" aria-label="Email" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><MdOutlineMail className="h-6 w-6 text-[#D44638]" /></Link>
             </div>
           </div>
