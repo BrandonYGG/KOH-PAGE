@@ -5,7 +5,7 @@ import { HardHat, Twitter, Facebook, Linkedin } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function Footer() {
-  const [currentYear, setCurrentYear] = useState<number | null>(null);
+  const [currentYear, setCurrentYear] = useState<number>(new Date().getFullYear());
 
   useEffect(() => {
     setCurrentYear(new Date().getFullYear());
@@ -45,7 +45,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t mt-8 pt-6 text-center text-sm text-muted-foreground">
-          {currentYear && <p>&copy; {currentYear} Construcciones Avanzadas KOH. Todos los derechos reservados.</p>}
+           <p>&copy; {currentYear} Construcciones Avanzadas KOH. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>
