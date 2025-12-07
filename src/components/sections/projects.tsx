@@ -53,7 +53,7 @@ export default function Projects() {
               </DialogTrigger>
               <DialogContent className="max-w-4xl p-2">
                 <DialogHeader>
-                  <DialogTitle className="sr-only">{project.title}</DialogTitle>
+                  <DialogTitle>{project.title}</DialogTitle>
                 </DialogHeader>
                 <Image
                   src={project.afterImageUrl}
