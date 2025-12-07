@@ -27,18 +27,22 @@ export default function Footer() {
               <li><Link href="#about" className="text-sm hover:text-primary" prefetch={false}>Quiénes Somos</Link></li>
               <li><Link href="#services" className="text-sm hover:text-primary" prefetch={false}>Servicios</Link></li>
               <li><Link href="#projects" className="text-sm hover:text-primary" prefetch={false}>Proyectos</Link></li>
-              <li><Link href="#contact" className="text-sm hover:text-primary" prefetch={false}>Contacto</Link></li>
+              <li><Link href="#standards" className="text-sm hover:text-primary" prefetch={false}>Estándares</Link></li>
             </ul>
           </div>
           <div className="flex flex-col items-start md:items-end">
-            <h4 className="font-headline text-lg font-semibold mb-4">Síguenos</h4>
+            <h4 className="font-headline text-lg font-semibold mb-4">Contacto</h4>
             <div className="flex space-x-4">
               <Link href="#" aria-label="Facebook" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaFacebookF className="h-6 w-6 text-[#1877F2]" /></Link>
               <Link href="#" aria-label="Instagram" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaInstagram className="h-6 w-6 text-[#E1306C]" /></Link>
               <Link href="#" aria-label="WhatsApp" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaWhatsapp className="h-6 w-6 text-[#25D366]" /></Link>
               <Link href="#" aria-label="TikTok" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaTiktok className="h-6 w-6 text-black" /></Link>
-              <Link href="mailto:contacto@koh.com" aria-label="Email" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><MdOutlineMail className="h-6 w-6 text-[#D44638]" /></Link>
             </div>
+            <div className="flex items-center gap-2 mt-4">
+               <MdOutlineMail className="h-6 w-6 text-[#D44638]" />
+               <a href="mailto:contacto@koh.com" className="text-sm hover:text-primary">contacto@koh.com</a>
+            </div>
+            
           </div>
         </div>
         <div className="border-t mt-8 pt-6 text-center text-sm text-muted-foreground">

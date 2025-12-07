@@ -14,7 +14,7 @@ const navLinks = [
   { href: '#services', label: 'Servicios' },
   { href: '#why-us', label: 'Por Qué Elegirnos' },
   { href: '#projects', label: 'Proyectos' },
-  { href: '#contact', label: 'Contacto' },
+  { href: '#standards', label: 'Estándares' },
 ];
 
 const Header: FC = () => {

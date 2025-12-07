@@ -5,7 +5,7 @@ import About from '@/components/sections/about';
 import Services from '@/components/sections/services';
 import WhyChooseUs from '@/components/sections/why-choose-us';
 import Gallery from '@/components/sections/gallery';
-import Contact from '@/components/sections/contact';
+import Standards from '@/components/sections/contact';
 
 export default function Home() {
   return (
@@ -17,7 +17,7 @@ export default function Home() {
         <Services />
         <WhyChooseUs />
         <Gallery />
-        <Contact />
+        <Standards />
       </main>
       <Footer />
     </div>
