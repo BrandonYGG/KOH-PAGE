@@ -1,4 +1,3 @@
-
 'use client';
 
 import type { FC } from 'react';
@@ -18,26 +17,23 @@ const navLinks = [
 ];
 
 const Header: FC = () => {
-  const [isScrolled, setIsScrolled] = useState<boolean>(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [hasMounted, setHasMounted] = useState(false);
 
   useEffect(() => {
-    setHasMounted(true);
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
     
     window.addEventListener('scroll', handleScroll);
-    handleScroll();
+    handleScroll(); // Check scroll position on mount
     
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   
-  const headerClasses = hasMounted ? 
-    isScrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
+  const headerClasses = isScrolled 
+    ? 'bg-background/80 backdrop-blur-sm shadow-md' 
     : 'bg-transparent';
-
 
   return (
     <header
