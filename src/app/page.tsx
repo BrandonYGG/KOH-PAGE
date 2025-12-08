@@ -1,4 +1,6 @@
-import Header from '@/components/layout/header';
+'use client';
+
+import dynamic from 'next/dynamic';
 import Footer from '@/components/layout/footer';
 import Hero from '@/components/sections/hero';
 import About from '@/components/sections/about';
@@ -6,6 +8,12 @@ import Services from '@/components/sections/services';
 import WhyChooseUs from '@/components/sections/why-choose-us';
 import Projects from '@/components/sections/projects';
 import Standards from '@/components/sections/contact';
+import { Skeleton } from '@/components/ui/skeleton';
+
+const Header = dynamic(() => import('@/components/layout/header'), {
+  ssr: false,
+  loading: () => <Skeleton className="w-full h-20" />,
+});
 
 export default function Home() {
   return (
