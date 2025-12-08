@@ -51,17 +51,18 @@ export default function Projects() {
                   </Card>
                 </div>
               </DialogTrigger>
-              <DialogContent className="max-w-4xl p-2">
+              <DialogContent className="max-w-4xl p-2 h-[90vh] flex flex-col">
                 <DialogHeader>
                   <DialogTitle>{project.title}</DialogTitle>
                 </DialogHeader>
-                <Image
-                  src={project.dialogImageUrl || project.afterImageUrl}
-                  alt={`Proyecto terminado - ${project.title}`}
-                  width={1200}
-                  height={800}
-                  className="object-contain rounded-md"
-                />
+                <div className="flex-1 relative">
+                  <Image
+                    src={project.dialogImageUrl || project.afterImageUrl}
+                    alt={`Proyecto terminado - ${project.title}`}
+                    fill
+                    className="object-contain rounded-md"
+                  />
+                </div>
               </DialogContent>
             </Dialog>
           ))}
