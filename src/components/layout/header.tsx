@@ -28,7 +28,7 @@ const Header: FC = () => {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="#" className="flex items-center gap-2" prefetch={false}>
-          <Image src="https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/447004259_122105767034330655_3325127721875964006_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeH24_K3C-cWk834ykM5zvTZ7VgYDBvQ0TPtWBgMG9DRM41jV08WqGl_INP82MI8y-kn2RSrhv-pJnIM9myochOT&nc_ohc=WLGDznsgwQgQ7kNvwHEw_NP&_nc_oc=Adl8rNM3Ji-p9k05_q14I6KPMxwXBSZS82CuU-qvpO_EOmSTEs2pzzk_rDqtJwViEjA&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=_t9O-B1HkllFPZlJ0CMawQ&oh=00_AfmKIebpK5ILmv_A9ux6-wGGlekwE-uvGQ9NojtpIs1dVg&oe=693AEB2F" alt="Construcciones Avanzadas KOH Logo" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
+          <Image src="https://scontent.fmex3-2.fna.fbcdn.net/v/t39.30808-6/447004259_122105767034330655_3325127721875964006_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeH24_K3C-cWk834ykM5zvTZ7VgYDBvQ0TPtWBgMG9DRM41jV08WqGl_INP82MI8y-kn2RSrhv-pJnIM9myochOT&_nc_ohc=WLGDznsgwQgQ7kNvwE-95kJ&_nc_oc=Adn0EtnBPTRfZUo8T0hEFHKJEJlkGgp2-4p5i5yWoTzm_UprBNjdR8wvG0bXjpbVKN3OXoo72lzC_qul4CKuO5zC&nc_zt=23&_nc_ht=scontent.fmex3-2.fna&_nc_gid=Ibt_EQQ2S9fMyJwYiC-Tug&oh=00_Aflru3RUgRVl1_AZZttREEapHJaWZpMjpGtro-C6NOaR-Q&oe=693C046F" alt="Construcciones Avanzadas KOH Logo" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
           <span className="text-xl font-bold font-headline text-primary">
             Construcciones Avanzadas KOH
           </span>
@@ -61,7 +61,7 @@ const Header: FC = () => {
                   onClick={() => setIsMobileMenuOpen(false)}
                   prefetch={false}
                 >
-                  <Image src="https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/447004259_122105767034330655_3325127721875964006_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeH24_K3C-cWk834ykM5zvTZ7VgYDBvQ0TPtWBgMG9DRM41jV08WqGl_INP82MI8y-kn2RSrhv-pJnIM9myochOT&nc_ohc=WLGDznsgwQgQ7kNvwHEw_NP&_nc_oc=Adl8rNM3Ji-p9k05_q14I6KPMxwXBSZS82CuU-qvpO_EOmSTEs2pzzk_rDqtJwViEjA&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=_t9O-B1HkllFPZlJ0CMawQ&oh=00_AfmKIebpK5ILmv_A9ux6-wGGlekwE-uvGQ9NojtpIs1dVg&oe=693AEB2F" alt="Construcciones Avanzadas KOH Logo" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
+                  <Image src="https://scontent.fmex3-2.fna.fbcdn.net/v/t39.30808-6/447004259_122105767034330655_3325127721875964006_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeH24_K3C-cWk834ykM5zvTZ7VgYDBvQ0TPtWBgMG9DRM41jV08WqGl_INP82MI8y-kn2RSrhv-pJnIM9myochOT&_nc_ohc=WLGDznsgwQgQ7kNvwE-95kJ&_nc_oc=Adn0EtnBPTRfZUo8T0hEFHKJEJlkGgp2-4p5i5yWoTzm_UprBNjdR8wvG0bXjpbVKN3OXoo72lzC_qul4CKuO5zC&nc_zt=23&_nc_ht=scontent.fmex3-2.fna&_nc_gid=Ibt_EQQ2S9fMyJwYiC-Tug&oh=00_Aflru3RUgRVl1_AZZttREEapHJaWZpMjpGtro-C6NOaR-Q&oe=693C046F" alt="Construcciones Avanzadas KOH Logo" width={40} height={40} className="h-10 w-10 rounded-full object-cover" />
                   <span className="text-xl font-bold font-headline">
                     Construcciones Avanzadas KOH
                   </span>
