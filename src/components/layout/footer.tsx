@@ -40,7 +40,7 @@ export default function Footer() {
                 <Link href="#" aria-label="TikTok" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}><FaTiktok className="h-6 w-6 text-black" /></Link>
             </div>
             <div className="flex items-center gap-2 mt-4">
-              <Link href="mailto:contacto@koh.com" aria-label="Gmail" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}>
+              <Link href="mailto:construccionesavanzadaskoh@gmail.com" aria-label="Gmail" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}>
                 <SiGmail className="h-6 w-6 text-[#D44638]" />
               </Link>
             </div>
