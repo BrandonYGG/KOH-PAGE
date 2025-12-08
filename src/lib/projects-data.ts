@@ -7,6 +7,7 @@ export type Project = {
   beforeImageHint: string;
   afterImageUrl: string;
   afterImageHint: string;
+  dialogImageUrl?: string;
 };
 
 export const projects: Project[] = data.projects;

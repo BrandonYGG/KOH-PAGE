@@ -31,7 +31,7 @@ export default function Projects() {
                 <div className="block group cursor-pointer">
                   <Card className="overflow-hidden shadow-lg h-full transform transition-transform duration-300 hover:-translate-y-2">
                     <CardHeader>
-                      <CardTitle className="font-headline text-lg truncate">{project.title}</CardTitle>
+                      <CardTitle className="font-headline text-lg">{project.title}</CardTitle>
                     </CardHeader>
                     <CardContent className="p-0 relative">
                       <div className="relative aspect-video">
@@ -56,7 +56,7 @@ export default function Projects() {
                   <DialogTitle>{project.title}</DialogTitle>
                 </DialogHeader>
                 <Image
-                  src={project.afterImageUrl}
+                  src={project.dialogImageUrl || project.afterImageUrl}
                   alt={`Proyecto terminado - ${project.title}`}
                   width={1200}
                   height={800}
