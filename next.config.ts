@@ -45,6 +45,12 @@ const nextConfig: NextConfig = {
         hostname: 'scontent.fmex3-2.fna.fbcdn.net',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'edificacionescruzruiz.netlify.app',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
