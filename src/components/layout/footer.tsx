@@ -5,7 +5,7 @@ import { SiGmail } from "react-icons/si";
 
 
 export default function Footer() {
-  const year = 2024;
+  const year = new Date().getFullYear();
 
   return (
     <footer className="bg-secondary text-secondary-foreground py-8">
@@ -27,7 +27,6 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="#about" className="text-sm hover:text-primary" prefetch={false}>Quiénes Somos</Link></li>
               <li><Link href="#services" className="text-sm hover:text-primary" prefetch={false}>Servicios</Link></li>
-              <li><Link href="#projects" className="text-sm hover:text-primary" prefetch={false}>Proyectos</Link></li>
               <li><Link href="#standards" className="text-sm hover:text-primary" prefetch={false}>Estándares</Link></li>
             </ul>
           </div>
