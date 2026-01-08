@@ -11,7 +11,7 @@ import {
   DialogTrigger,
 } from '@/components/ui/dialog';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Eye } from 'lucide-react';
+import { Eye, ImageIcon } from 'lucide-react';
 import projectsData from '@/lib/projects-data.json';
 import { ScrollArea } from '../ui/scroll-area';
 
@@ -61,13 +61,8 @@ export default function Projects() {
                       </CardTitle>
                     </CardHeader>
                     <CardContent className="p-0 relative flex-grow">
-                      <div className="relative aspect-video">
-                        <Image
-                          src={project.beforeImageUrl}
-                          alt={`Antes - ${project.title}`}
-                          fill
-                          className="object-cover transition-transform duration-300 group-hover:scale-105"
-                        />
+                      <div className="relative aspect-video bg-muted/50 flex items-center justify-center">
+                        <ImageIcon className="h-12 w-12 text-muted-foreground/50" />
                         <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                           <Eye className="h-10 w-10 text-white" />
                         </div>
@@ -89,13 +84,17 @@ export default function Projects() {
               <DialogDescription>{selectedProject.description}</DialogDescription>
             </DialogHeader>
             <ScrollArea className="flex-grow">
-              <div className="relative w-full h-full min-h-[50dvh]">
-                <Image
-                  src={selectedProject.dialogImageUrl || selectedProject.beforeImageUrl}
-                  alt={`Detalle - ${selectedProject.title}`}
-                  fill
-                  className="object-contain rounded-md"
-                />
+              <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
+                {selectedProject.dialogImageUrl ? (
+                  <Image
+                    src={selectedProject.dialogImageUrl}
+                    alt={`Detalle - ${selectedProject.title}`}
+                    fill
+                    className="object-contain rounded-md"
+                  />
+                ) : (
+                  <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                )}
               </div>
             </ScrollArea>
           </DialogContent>
