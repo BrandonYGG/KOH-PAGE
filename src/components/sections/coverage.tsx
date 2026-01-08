@@ -4,9 +4,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 const coverageAreas = [
   'Texcoco', 'Ixtapaluca', 'Los Reyes', 'Ixtapalapa', 'Tláhuac',
   'Valle de Chalco', 'Chalco de Díaz Covarrubias', 'Cocotitlán', 'Temamatla',
-  'Juchitepec', 'Ayapango', 'Amecameca', 'Morelos', 'Puebla',
-  'Xochimilco', 'Mixquic', 'Canal de Chalco',
-  'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan'
+  'Juchitepec', 'Ayapango', 'Amecameca', 'Xochimilco', 'Mixquic', 'Canal de Chalco',
+  'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan', 'Morelos', 'Puebla'
 ];
 
 export default function Coverage() {
