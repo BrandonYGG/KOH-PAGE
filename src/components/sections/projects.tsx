@@ -1,0 +1,106 @@
+'use client';
+
+import { useState } from 'react';
+import Image from 'next/image';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from '@/components/ui/dialog';
+import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
+import { Eye } from 'lucide-react';
+import projectsData from '@/lib/projects-data.json';
+import { ScrollArea } from '../ui/scroll-area';
+
+interface Project {
+  id: string;
+  title: string;
+  description: string;
+  beforeImageUrl: string;
+  dialogImageUrl?: string;
+}
+
+export default function Projects() {
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const projects: Project[] = projectsData;
+
+  return (
+    <section id="projects" className="py-16 md:py-24 bg-secondary">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-primary">
+            Nuestros Proyectos
+          </h2>
+          <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+            Explora una selección de nuestros trabajos, donde la calidad y la
+            innovación se encuentran.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+          {projects.map((project) => (
+            <Dialog
+              key={project.id}
+              onOpenChange={(isOpen) => {
+                if (isOpen) {
+                  setSelectedProject(project);
+                } else {
+                  setSelectedProject(null);
+                }
+              }}
+            >
+              <DialogTrigger asChild>
+                <div className="block group cursor-pointer">
+                  <Card className="overflow-hidden shadow-lg transform transition-transform duration-300 hover:-translate-y-2 h-full flex flex-col">
+                    <CardHeader>
+                      <CardTitle className="font-headline text-lg">
+                        {project.title}
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="p-0 relative flex-grow">
+                      <div className="relative aspect-video">
+                        <Image
+                          src={project.beforeImageUrl}
+                          alt={`Antes - ${project.title}`}
+                          fill
+                          className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                        <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                          <Eye className="h-10 w-10 text-white" />
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </div>
+              </DialogTrigger>
+            </Dialog>
+          ))}
+        </div>
+
+        {selectedProject && (
+          <DialogContent className="max-w-4xl w-full h-[90dvh] flex flex-col">
+            <DialogHeader>
+              <DialogTitle className="text-2xl font-headline">
+                {selectedProject.title}
+              </DialogTitle>
+              <DialogDescription>{selectedProject.description}</DialogDescription>
+            </DialogHeader>
+            <ScrollArea className="flex-grow">
+              <div className="relative w-full h-full min-h-[50dvh]">
+                <Image
+                  src={selectedProject.dialogImageUrl || selectedProject.beforeImageUrl}
+                  alt={`Detalle - ${selectedProject.title}`}
+                  fill
+                  className="object-contain rounded-md"
+                />
+              </div>
+            </ScrollArea>
+          </DialogContent>
+        )}
+      </div>
+    </section>
+  );
+}

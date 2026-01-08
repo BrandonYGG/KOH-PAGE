@@ -27,6 +27,7 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="#about" className="text-sm hover:text-primary" prefetch={false}>Quiénes Somos</Link></li>
               <li><Link href="#services" className="text-sm hover:text-primary" prefetch={false}>Servicios</Link></li>
+              <li><Link href="#projects" className="text-sm hover:text-primary" prefetch={false}>Nuestros Proyectos</Link></li>
               <li><Link href="#standards" className="text-sm hover:text-primary" prefetch={false}>Estándares</Link></li>
             </ul>
           </div>

@@ -14,6 +14,12 @@ const Header = dynamic(() => import('@/components/layout/header'), {
   loading: () => <Skeleton className="w-full h-20" />,
 });
 
+const Projects = dynamic(() => import('@/components/sections/projects'), {
+  ssr: false,
+  loading: () => <Skeleton className="w-full h-64" />,
+});
+
+
 export default function Home() {
   return (
     <div className="flex flex-col min-h-dvh bg-background">
@@ -23,6 +29,7 @@ export default function Home() {
         <About />
         <Services />
         <WhyChooseUs />
+        <Projects />
         <Standards />
       </main>
       <Footer />
