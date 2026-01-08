@@ -10,7 +10,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from '@/components/ui/dialog';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/components/ui/card';
 import { Eye, ImageIcon } from 'lucide-react';
 import projectsData from '@/lib/projects-data.json';
 import { ScrollArea } from '../ui/scroll-area';
@@ -59,6 +59,7 @@ export default function Projects() {
                       <CardTitle className="font-headline text-lg">
                         {project.title}
                       </CardTitle>
+                      <CardDescription className="text-sm pt-2">{project.description}</CardDescription>
                     </CardHeader>
                     <CardContent className="p-0 relative flex-grow">
                       <div className="relative aspect-video bg-muted/50 flex items-center justify-center">
@@ -85,16 +86,7 @@ export default function Projects() {
             </DialogHeader>
             <ScrollArea className="flex-grow">
               <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
-                {selectedProject.dialogImageUrl ? (
-                  <Image
-                    src={selectedProject.dialogImageUrl}
-                    alt={`Detalle - ${selectedProject.title}`}
-                    fill
-                    className="object-contain rounded-md"
-                  />
-                ) : (
-                  <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
-                )}
+                 <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
               </div>
             </ScrollArea>
           </DialogContent>
