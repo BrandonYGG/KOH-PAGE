@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
 const coverageAreas = [
-  'Texcoco', 'Ixtapaluca', 'Los Reyes', 'Ixtapalapa', 'Tláhuac',
+  'Texcoco', 'Ixtapaluca', 'Los Reyes', 'Iztapalapa', 'Tláhuac',
   'Valle de Chalco', 'Chalco de Díaz Covarrubias', 'Cocotitlán', 'Temamatla',
   'Juchitepec', 'Ayapango', 'Amecameca', 'Xochimilco', 'Mixquic', 'Canal de Chalco',
   'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan', 'Morelos', 'Puebla',
