@@ -5,7 +5,7 @@ const coverageAreas = [
   'Texcoco', 'Ixtapaluca', 'Los Reyes', 'Ixtapalapa', 'Tláhuac',
   'Valle de Chalco', 'Chalco de Díaz Covarrubias', 'Cocotitlán', 'Temamatla',
   'Juchitepec', 'Ayapango', 'Amecameca', 'Morelos', 'Puebla',
-  'Xochimilco', 'Mixquic', 'Tláhuac', 'Canal de Chalco',
+  'Xochimilco', 'Mixquic', 'Canal de Chalco',
   'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan'
 ];
 
@@ -45,7 +45,7 @@ export default function Coverage() {
               <CardContent>
                 <ul className="columns-2 sm:columns-3 text-muted-foreground space-y-2">
                   {coverageAreas.map((area, index) => (
-                    <li key={index} className="break-inside-avoid">{area}</li>
+                    <li key={`${area}-${index}`} className="break-inside-avoid">{area}</li>
                   ))}
                 </ul>
               </CardContent>
