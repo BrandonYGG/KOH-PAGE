@@ -40,19 +40,14 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {projects.map((project) => (
-            <Dialog
-              key={project.id}
-              onOpenChange={(isOpen) => {
-                if (isOpen) {
-                  setSelectedProject(project);
-                } else {
-                  setSelectedProject(null);
-                }
-              }}
-            >
-              <DialogTrigger asChild>
+        <Dialog onOpenChange={(isOpen) => !isOpen && setSelectedProject(null)}>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            {projects.map((project) => (
+              <DialogTrigger
+                asChild
+                key={project.id}
+                onClick={() => setSelectedProject(project)}
+              >
                 <div className="block group cursor-pointer">
                   <Card className="overflow-hidden shadow-lg transform transition-transform duration-300 hover:-translate-y-2 h-full flex flex-col">
                     <CardHeader>
@@ -72,34 +67,34 @@ export default function Projects() {
                   </Card>
                 </div>
               </DialogTrigger>
-            </Dialog>
-          ))}
-        </div>
+            ))}
+          </div>
 
-        {selectedProject && (
-          <DialogContent className="max-w-4xl w-full h-[90dvh] flex flex-col">
-            <DialogHeader>
-              <DialogTitle className="text-2xl font-headline">
-                {selectedProject.title}
-              </DialogTitle>
-              <DialogDescription>{selectedProject.description}</DialogDescription>
-            </DialogHeader>
-            <ScrollArea className="flex-grow">
-              <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
-                 {selectedProject.dialogImageUrl ? (
-                    <Image
-                      src={selectedProject.dialogImageUrl}
-                      alt={`Imagen del proyecto ${selectedProject.title}`}
-                      fill
-                      className="object-contain"
-                    />
-                  ) : (
-                    <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
-                  )}
-              </div>
-            </ScrollArea>
-          </DialogContent>
-        )}
+          {selectedProject && (
+            <DialogContent className="max-w-4xl w-full h-[90dvh] flex flex-col">
+              <DialogHeader>
+                <DialogTitle className="text-2xl font-headline">
+                  {selectedProject.title}
+                </DialogTitle>
+                <DialogDescription>{selectedProject.description}</DialogDescription>
+              </DialogHeader>
+              <ScrollArea className="flex-grow">
+                <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
+                   {selectedProject.dialogImageUrl ? (
+                      <Image
+                        src={selectedProject.dialogImageUrl}
+                        alt={`Imagen del proyecto ${selectedProject.title}`}
+                        fill
+                        className="object-contain"
+                      />
+                    ) : (
+                      <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                    )}
+                </div>
+              </ScrollArea>
+            </DialogContent>
+          )}
+        </Dialog>
       </div>
     </section>
   );
