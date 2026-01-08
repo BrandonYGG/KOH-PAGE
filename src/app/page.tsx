@@ -8,6 +8,7 @@ import Services from '@/components/sections/services';
 import WhyChooseUs from '@/components/sections/why-choose-us';
 import Standards from '@/components/sections/contact';
 import { Skeleton } from '@/components/ui/skeleton';
+import Coverage from '@/components/sections/coverage';
 
 const Header = dynamic(() => import('@/components/layout/header'), {
   ssr: false,
@@ -29,6 +30,7 @@ export default function Home() {
         <About />
         <Services />
         <WhyChooseUs />
+        <Coverage />
         <Projects />
         <Standards />
       </main>

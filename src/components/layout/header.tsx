@@ -13,6 +13,7 @@ const navLinks = [
   { href: '#about', label: 'Quiénes Somos' },
   { href: '#services', label: 'Servicios' },
   { href: '#why-us', label: 'Por Qué Elegirnos' },
+  { href: '#coverage', label: 'Cobertura' },
   { href: '#projects', label: 'Nuestros Proyectos' },
   { href: '#standards', label: 'Estándares' },
 ];
