@@ -23,7 +23,7 @@ export default function Coverage() {
         <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-center">
           <div className="md:col-span-2 relative aspect-square">
             <Image 
-              src="https://picsum.photos/seed/mexico-state-map/600/600"
+              src="https://i.ibb.co/rfnLScJ/mapa.png"
               alt="Mapa del Estado de México"
               fill
               className="object-cover rounded-lg shadow-lg"
