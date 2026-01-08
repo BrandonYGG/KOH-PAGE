@@ -36,7 +36,7 @@ export default function Coverage() {
               <CardHeader>
                 <CardTitle className="font-headline text-xl">Áreas de Servicio Principales</CardTitle>
                 <CardDescription>
-                  Nuestra experiencia abarca las siguientes localidades y sus alrededores:
+                  Ofrecemos nuestros servicios en las siguientes localidades y sus alrededores:
                 </CardDescription>
               </CardHeader>
               <CardContent>
