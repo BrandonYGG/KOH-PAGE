@@ -24,14 +24,14 @@ export default function Coverage() {
         <div className="grid md:grid-cols-5 gap-8 md:gap-12 items-center">
           <div className="md:col-span-2 relative aspect-square">
             <Image 
-              src="https://picsum.photos/seed/map/600/600"
-              alt="Mapa de cobertura"
+              src="https://picsum.photos/seed/edomex/600/600"
+              alt="Mapa del oriente del Estado de México"
               fill
               className="object-cover rounded-lg shadow-lg"
-              data-ai-hint="coverage map mexico city"
+              data-ai-hint="east mexico state"
             />
-            <div className="absolute inset-0 bg-primary/20 rounded-lg flex items-center justify-center">
-              <div className="w-1/2 h-1/2 rounded-full bg-blue-500/50 animate-pulse"></div>
+            <div className="absolute inset-0 bg-primary/30 rounded-lg flex items-center justify-center">
+              <div className="w-2/3 h-2/3 rounded-full bg-blue-500/30 animate-pulse"></div>
             </div>
           </div>
           <div className="md:col-span-3">
