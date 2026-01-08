@@ -86,7 +86,16 @@ export default function Projects() {
             </DialogHeader>
             <ScrollArea className="flex-grow">
               <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
-                 <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                 {selectedProject.dialogImageUrl ? (
+                    <Image
+                      src={selectedProject.dialogImageUrl}
+                      alt={`Imagen del proyecto ${selectedProject.title}`}
+                      fill
+                      className="object-contain"
+                    />
+                  ) : (
+                    <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                  )}
               </div>
             </ScrollArea>
           </DialogContent>
