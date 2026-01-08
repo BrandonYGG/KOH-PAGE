@@ -29,9 +29,6 @@ export default function Coverage() {
               className="object-cover rounded-lg shadow-lg"
               data-ai-hint="mexico state map"
             />
-            <div className="absolute inset-0 bg-primary/30 rounded-lg flex items-center justify-center">
-              <div className="w-2/3 h-2/3 rounded-full bg-blue-500/30 animate-pulse"></div>
-            </div>
           </div>
           <div className="md:col-span-3">
             <Card>
