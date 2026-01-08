@@ -2,63 +2,63 @@
   {
     "id": "proj-1",
     "title": "Plaza Atlautla Tepecoculco",
-    "description": "Construcción de la Plaza Atlautla Tepecoculco.",
+    "description": "Transformación de un espacio público en un centro de vida comunitario, fomentando la convivencia y el desarrollo local.",
     "beforeImageUrl": "https://picsum.photos/seed/proj1/400/300",
-    "dialogImageUrl": "https://picsum.photos/seed/proj1/800/600"
+    "dialogImageUrl": "https://edificacionescruzruiz.netlify.app/infografias/Info1.jpg"
   },
   {
     "id": "proj-2",
     "title": "Parque Lineal Urbano en Ayapango",
-    "description": "Desarrollo del Parque Lineal Urbano en Ayapango para la comunidad.",
+    "description": "Creación de un pulmón verde y corredor recreativo para mejorar la calidad de vida y el esparcimiento de los habitantes.",
     "beforeImageUrl": "https://picsum.photos/seed/proj2/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj2/800/600"
   },
   {
     "id": "proj-3",
     "title": "Almacén Industrial (Tienda 3B)",
-    "description": "Construcción de un almacén industrial para la cadena de tiendas 3B.",
+    "description": "Diseño y construcción de una solución logística a gran escala, optimizada para la eficiencia operativa y el almacenamiento moderno.",
     "beforeImageUrl": "https://picsum.photos/seed/proj3/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj3/800/600"
   },
   {
     "id": "proj-4",
     "title": "Unidad Deportiva Santiago Tepopula",
-    "description": "Creación de la Unidad Deportiva en Santiago Tepopula.",
+    "description": "Fomento al deporte y la salud comunitaria a través de la creación de instalaciones modernas y seguras para diversas disciplinas.",
     "beforeImageUrl": "https://picsum.photos/seed/proj4/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj4/800/600"
   },
   {
     "id": "proj-5",
     "title": "Plaza Cívica de Santiago Tepopula",
-    "description": "Remodelación y construcción de la Plaza Cívica de Santiago Tepopula.",
+    "description": "Renovación integral del corazón del pueblo, creando un espacio digno para eventos cívicos, culturales y sociales.",
     "beforeImageUrl": "https://picsum.photos/seed/proj5/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj5/800/600"
   },
   {
     "id": "proj-6",
     "title": "Plaza San Juan Tehuixtitlan",
-    "description": "Construcción de la nueva plaza en San Juan Tehuixtitlan.",
+    "description": "Construcción de un nuevo punto de encuentro que integra tradición y modernidad para el disfrute de la comunidad.",
     "beforeImageUrl": "https://picsum.photos/seed/proj6/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj6/800/600"
   },
   {
     "id": "proj-7",
     "title": "Pavimentación Calle Matamoros",
-    "description": "Proyecto de pavimentación de la Calle Matamoros.",
+    "description": "Mejora de la infraestructura vial para garantizar una movilidad más segura, fluida y eficiente para residentes y vehículos.",
     "beforeImageUrl": "https://picsum.photos/seed/proj7/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj7/800/600"
   },
   {
     "id": "proj-8",
     "title": "Pavimentación Calle 20 de Noviembre",
-    "description": "Proyecto de pavimentación de la Calle 20 de Noviembre.",
+    "description": "Modernización de una arteria clave, mejorando la conectividad y la calidad de vida de la zona con concreto de alta durabilidad.",
     "beforeImageUrl": "https://picsum.photos/seed/proj8/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj8/800/600"
   },
   {
     "id": "proj-9",
     "title": "Cancha de fútbol \"La Playa\"",
-    "description": "Construcción y acondicionamiento de la cancha de fútbol \"La Playa\".",
+    "description": "Creación de un espacio deportivo de primer nivel para promover el talento local y ofrecer un área de recreación para todas las edades.",
     "beforeImageUrl": "https://picsum.photos/seed/proj9/400/300",
     "dialogImageUrl": "https://picsum.photos/seed/proj9/800/600"
   }
