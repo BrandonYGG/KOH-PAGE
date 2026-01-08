@@ -5,7 +5,8 @@ const coverageAreas = [
   'Texcoco', 'Ixtapaluca', 'Los Reyes', 'Ixtapalapa', 'Tláhuac',
   'Valle de Chalco', 'Chalco de Díaz Covarrubias', 'Cocotitlán', 'Temamatla',
   'Juchitepec', 'Ayapango', 'Amecameca', 'Xochimilco', 'Mixquic', 'Canal de Chalco',
-  'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan', 'Morelos', 'Puebla'
+  'Calz. Miramontes', 'Coapa', 'Coyoacán', 'Tlalpan', 'Morelos', 'Puebla',
+  'Y muchos más (incluyendo el extranjero)'
 ];
 
 export default function Coverage() {
