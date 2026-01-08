@@ -1,27 +1,65 @@
 [
   {
     "id": "proj-1",
-    "title": "Plaza Tepecoculco, Atlahutla, Estado de México",
-    "description": "Construcción de plaza comercial en Atlahutla, Estado de México.",
-    "beforeImageUrl": "https://scontent.fmex3-2.fna.fbcdn.net/v/t51.82787-15/534712700_17906454741226886_2658645581582348429_n.webp?stp=dst-jpg_tt6&_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEkbN57C-NnJppCEqhjJPrgtLCMDPNa6nm0sIwM81rqefzeN1VtqQqHArN09Z24VFd0w8NhUeGi-b7yLJ98iyeo&_nc_ohc=lQNhUF20SRQQ7kNvwEfIjfK&_nc_oc=AdlEdU9sdUZwND82WICJs2EDIuUsVG4jj1-jMXaWSSpQ3RfpZcukptBAga14umn8_pRViQdNPqtbAw68hOEEyNnR&_nc_zt=23&_nc_ht=scontent.fmex3-2.fna&_nc_gid=CA54IKuNPNsO4i06vKNczQ&oh=00_AfkvF8ex-in92PJZ37YgkAwDVD5EZsINclmGKqsEsL9-vg&oe=693BF9E6",
-    "dialogImageUrl": "https://edificacionescruzruiz.netlify.app/infografias/Info1.jpg"
+    "title": "Plaza Atlautla Tepecoculco",
+    "description": "Construcción de la Plaza Atlautla Tepecoculco.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj1/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj1/800/600"
   },
   {
     "id": "proj-2",
-    "title": "Diseño de Interiores",
-    "description": "Transformación completa de espacios residenciales para un estilo moderno y funcional.",
-    "beforeImageUrl": "https://images.unsplash.com/photo-1600210492493-0946911123ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjQ5OTg4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    "title": "Parque Lineal Urbano en Ayapango",
+    "description": "Desarrollo del Parque Lineal Urbano en Ayapango para la comunidad.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj2/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj2/800/600"
   },
   {
     "id": "proj-3",
-    "title": "Construcción Comercial",
-    "description": "Edificación de un complejo de oficinas de vanguardia en el corazón de la ciudad.",
-    "beforeImageUrl": "https://images.unsplash.com/photo-1594484208280-efa00f96fc21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjQ5ODMyODh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    "title": "Almacén Industrial (Tienda 3B)",
+    "description": "Construcción de un almacén industrial para la cadena de tiendas 3B.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj3/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj3/800/600"
   },
   {
     "id": "proj-4",
-    "title": "Ampliación de Vivienda",
-    "description": "Ampliación de una casa familiar para añadir un segundo nivel y una terraza.",
-    "beforeImageUrl": "https://images.unsplash.com/photo-1546213290-e1b492ab3eee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXRhaWwlMjBzdG9yZXxlbnwwfHx8fDE3NjUwMjc0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    "title": "Unidad Deportiva Santiago Tepopula",
+    "description": "Creación de la Unidad Deportiva en Santiago Tepopula.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj4/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj4/800/600"
+  },
+  {
+    "id": "proj-5",
+    "title": "Plaza Cívica de Santiago Tepopula",
+    "description": "Remodelación y construcción de la Plaza Cívica de Santiago Tepopula.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj5/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj5/800/600"
+  },
+  {
+    "id": "proj-6",
+    "title": "Plaza San Juan Tehuixtitlan",
+    "description": "Construcción de la nueva plaza en San Juan Tehuixtitlan.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj6/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj6/800/600"
+  },
+  {
+    "id": "proj-7",
+    "title": "Pavimentación Calle Matamoros",
+    "description": "Proyecto de pavimentación de la Calle Matamoros.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj7/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj7/800/600"
+  },
+  {
+    "id": "proj-8",
+    "title": "Pavimentación Calle 20 de Noviembre",
+    "description": "Proyecto de pavimentación de la Calle 20 de Noviembre.",
+    "beforeImageUrl": "https://picsum.photos/seed/proj8/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj8/800/600"
+  },
+  {
+    "id": "proj-9",
+    "title": "Cancha de fútbol \"La Playa\"",
+    "description": "Construcción y acondicionamiento de la cancha de fútbol \"La Playa\".",
+    "beforeImageUrl": "https://picsum.photos/seed/proj9/400/300",
+    "dialogImageUrl": "https://picsum.photos/seed/proj9/800/600"
   }
-]]
+]
