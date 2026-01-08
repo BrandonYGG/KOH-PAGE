@@ -54,11 +54,16 @@ export default function Projects() {
                       <CardTitle className="font-headline text-lg">
                         {project.title}
                       </CardTitle>
-                      <CardDescription className="text-sm pt-2">{project.description}</CardDescription>
+                      <CardDescription className="text-sm pt-2 h-16 overflow-hidden">{project.description}</CardDescription>
                     </CardHeader>
                     <CardContent className="p-0 relative flex-grow">
-                      <div className="relative aspect-video bg-muted/50 flex items-center justify-center">
-                        <ImageIcon className="h-12 w-12 text-muted-foreground/50" />
+                      <div className="relative aspect-video bg-muted/50">
+                        <Image
+                          src={project.beforeImageUrl}
+                          alt={`Miniatura del proyecto ${project.title}`}
+                          fill
+                          className="object-cover"
+                        />
                         <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                           <Eye className="h-10 w-10 text-white" />
                         </div>
