@@ -57,6 +57,7 @@ export default function Projects() {
                           alt={`Miniatura del proyecto ${project.title}`}
                           fill
                           className="object-cover"
+                          unoptimized
                         />
                         <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                           <Eye className="h-10 w-10 text-white" />
@@ -91,6 +92,7 @@ export default function Projects() {
                         alt={`Imagen del proyecto ${selectedProject.title}`}
                         fill
                         className="object-contain"
+                        unoptimized
                       />
                     ) : (
                       <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
