@@ -9,7 +9,7 @@ export default function About() {
               Quiénes Somos
             </h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto md:mx-0">
-              ¡Tenemos experiencia desde el 2011! Hacemos tus sueños realidad, nos especializamos en el diseño arquitectónico y la construcción, nuestro trabajo nos define, garantizando nuestra estabilidad por generaciones.
+              ¡Tenemos experiencia una basta experiencia! Hacemos tus sueños realidad, nos especializamos en el diseño arquitectónico y la construcción, nuestro trabajo nos define, garantizando nuestra estabilidad por generaciones.
             </p>
             <div className="space-y-4 pt-4">
               <div>

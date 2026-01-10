@@ -50,13 +50,7 @@ export default function Projects() {
               >
                 <div className="block group cursor-pointer">
                   <Card className="overflow-hidden shadow-lg transform transition-transform duration-300 hover:-translate-y-2 h-full flex flex-col">
-                    <CardHeader>
-                      <CardTitle className="font-headline text-lg">
-                        {project.title}
-                      </CardTitle>
-                      <CardDescription className="text-sm pt-2 h-16 overflow-hidden">{project.description}</CardDescription>
-                    </CardHeader>
-                    <CardContent className="p-0 relative flex-grow">
+                    <CardContent className="p-0 relative">
                       <div className="relative aspect-video bg-muted/50">
                         <Image
                           src={project.beforeImageUrl}
@@ -69,6 +63,12 @@ export default function Projects() {
                         </div>
                       </div>
                     </CardContent>
+                    <CardHeader className="flex-grow">
+                      <CardTitle className="font-headline text-lg">
+                        {project.title}
+                      </CardTitle>
+                      <CardDescription className="text-sm pt-2 h-16 overflow-hidden">{project.description}</CardDescription>
+                    </CardHeader>
                   </Card>
                 </div>
               </DialogTrigger>
