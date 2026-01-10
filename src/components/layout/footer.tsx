@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { FaFacebookF, FaInstagram, FaWhatsapp, FaTiktok } from "react-icons/fa";
-import { SiGmail } from "react-icons/si";
+import { FaFacebookF, FaInstagram, FaWhatsapp, FaTiktok, FaEnvelope } from "react-icons/fa6";
 
 
 export default function Footer() {
@@ -42,7 +41,7 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-2 mt-4">
               <Link href="mailto:construccionesavanzadaskoh@gmail.com" aria-label="Gmail" className="text-muted-foreground transition-transform duration-300 hover:-translate-y-1" prefetch={false}>
-                <SiGmail className="h-6 w-6 text-[#D44638]" />
+                <FaEnvelope className="h-6 w-6 text-[#D44638]" />
               </Link>
             </div>
           </div>
