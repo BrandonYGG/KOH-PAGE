@@ -14,15 +14,20 @@ import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/com
 import { Eye, ImageIcon } from 'lucide-react';
 import projectsData from '@/lib/projects-data.json';
 import { ScrollArea } from '../ui/scroll-area';
-import { Separator } from '../ui/separator';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
 
 interface Project {
   id: string;
   title: string;
   description: string;
   beforeImageUrl: string;
-  dialogImageUrl?: string;
-  infographicUrl?: string;
+  gallery: string[];
 }
 
 export default function Projects() {
@@ -86,39 +91,33 @@ export default function Projects() {
                 </DialogTitle>
                 <DialogDescription>{selectedProject.description}</DialogDescription>
               </DialogHeader>
-              <ScrollArea className="flex-grow pr-4">
-                <div className="flex flex-col gap-4">
-                   {selectedProject.dialogImageUrl ? (
-                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md">
-                        <Image
-                          src={selectedProject.dialogImageUrl}
-                          alt={`Imagen del proyecto ${selectedProject.title}`}
-                          fill
-                          className="object-contain"
-                          unoptimized
-                        />
-                      </div>
-                    ) : (
-                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
-                        <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
-                      </div>
-                    )}
-                  
-                  {selectedProject.infographicUrl && (
-                    <>
-                      <Separator className="my-4" />
-                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md">
-                        <Image
-                          src={selectedProject.infographicUrl}
-                          alt={`Infografía del proyecto ${selectedProject.title}`}
-                          fill
-                          className="object-contain"
-                          unoptimized
-                        />
-                      </div>
-                    </>
-                  )}
-                </div>
+              <ScrollArea className="flex-grow pr-4 -mr-4">
+                {selectedProject.gallery && selectedProject.gallery.length > 0 ? (
+                  <Carousel className="w-full">
+                    <CarouselContent>
+                      {selectedProject.gallery.map((imageUrl, index) => (
+                        <CarouselItem key={index}>
+                          <div className="relative w-full min-h-[70dvh] bg-muted/10 rounded-md flex justify-center items-start py-4">
+                            <Image
+                              src={imageUrl}
+                              alt={`Imagen ${index + 1} del proyecto ${selectedProject.title}`}
+                              width={800}
+                              height={1200}
+                              className="object-contain w-auto h-auto max-w-full max-h-full"
+                              unoptimized
+                            />
+                          </div>
+                        </CarouselItem>
+                      ))}
+                    </CarouselContent>
+                    <CarouselPrevious className="ml-14" />
+                    <CarouselNext className="mr-14" />
+                  </Carousel>
+                ) : (
+                  <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
+                    <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                  </div>
+                )}
               </ScrollArea>
             </DialogContent>
           )}
