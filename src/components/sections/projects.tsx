@@ -14,6 +14,7 @@ import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/com
 import { Eye, ImageIcon } from 'lucide-react';
 import projectsData from '@/lib/projects-data.json';
 import { ScrollArea } from '../ui/scroll-area';
+import { Separator } from '../ui/separator';
 
 interface Project {
   id: string;
@@ -21,6 +22,7 @@ interface Project {
   description: string;
   beforeImageUrl: string;
   dialogImageUrl?: string;
+  infographicUrl?: string;
 }
 
 export default function Projects() {
@@ -84,19 +86,38 @@ export default function Projects() {
                 </DialogTitle>
                 <DialogDescription>{selectedProject.description}</DialogDescription>
               </DialogHeader>
-              <ScrollArea className="flex-grow">
-                <div className="relative w-full h-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
+              <ScrollArea className="flex-grow pr-4">
+                <div className="flex flex-col gap-4">
                    {selectedProject.dialogImageUrl ? (
-                      <Image
-                        src={selectedProject.dialogImageUrl}
-                        alt={`Imagen del proyecto ${selectedProject.title}`}
-                        fill
-                        className="object-contain"
-                        unoptimized
-                      />
+                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md">
+                        <Image
+                          src={selectedProject.dialogImageUrl}
+                          alt={`Imagen del proyecto ${selectedProject.title}`}
+                          fill
+                          className="object-contain"
+                          unoptimized
+                        />
+                      </div>
                     ) : (
-                      <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
+                        <ImageIcon className="h-24 w-24 text-muted-foreground/50" />
+                      </div>
                     )}
+                  
+                  {selectedProject.infographicUrl && (
+                    <>
+                      <Separator className="my-4" />
+                      <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md">
+                        <Image
+                          src={selectedProject.infographicUrl}
+                          alt={`Infografía del proyecto ${selectedProject.title}`}
+                          fill
+                          className="object-contain"
+                          unoptimized
+                        />
+                      </div>
+                    </>
+                  )}
                 </div>
               </ScrollArea>
             </DialogContent>
