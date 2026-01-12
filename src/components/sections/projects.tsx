@@ -93,7 +93,7 @@ export default function Projects() {
               </DialogHeader>
               <ScrollArea className="flex-grow pr-4 -mr-4">
                 {selectedProject.gallery && selectedProject.gallery.length > 0 ? (
-                  <Carousel className="w-full">
+                  <Carousel className="w-full relative">
                     <CarouselContent>
                       {selectedProject.gallery.map((imageUrl, index) => (
                         <CarouselItem key={index}>
@@ -110,8 +110,8 @@ export default function Projects() {
                         </CarouselItem>
                       ))}
                     </CarouselContent>
-                    <CarouselPrevious className="ml-14" />
-                    <CarouselNext className="mr-14" />
+                    <CarouselPrevious className="absolute left-2 top-1/2 -translate-y-1/2 z-10" />
+                    <CarouselNext className="absolute right-2 top-1/2 -translate-y-1/2 z-10" />
                   </Carousel>
                 ) : (
                   <div className="relative w-full min-h-[50dvh] bg-muted/50 rounded-md flex items-center justify-center">
