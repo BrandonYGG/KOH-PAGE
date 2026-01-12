@@ -97,13 +97,13 @@ export default function Projects() {
                     <CarouselContent>
                       {selectedProject.gallery.map((imageUrl, index) => (
                         <CarouselItem key={index}>
-                          <div className="relative w-full min-h-[70dvh] bg-muted/10 rounded-md flex justify-center items-start py-4">
+                          <div className="relative w-full h-[70vh] bg-muted/10 rounded-md flex justify-center items-center py-4">
                             <Image
                               src={imageUrl}
                               alt={`Imagen ${index + 1} del proyecto ${selectedProject.title}`}
-                              width={800}
-                              height={1200}
-                              className="object-contain w-auto h-auto max-w-full max-h-full"
+                              width={1200}
+                              height={1800}
+                              className="object-contain w-auto h-full"
                               unoptimized
                             />
                           </div>
