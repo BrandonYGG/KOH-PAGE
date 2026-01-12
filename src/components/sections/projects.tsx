@@ -93,16 +93,16 @@ export default function Projects() {
               </DialogHeader>
               <ScrollArea className="flex-grow pr-4 -mr-4">
                 {selectedProject.gallery && selectedProject.gallery.length > 0 ? (
-                   <Carousel className="w-full relative">
+                  <Carousel className="w-full relative">
                     <CarouselContent>
                       {selectedProject.gallery.map((imageUrl, index) => (
                         <CarouselItem key={index}>
-                          <div className="relative w-full h-[70vh] bg-muted/10 rounded-md flex justify-center items-center py-4">
-                             <Image
+                          <div className="relative aspect-[9/16] w-full max-h-[75vh] mx-auto">
+                            <Image
                               src={imageUrl}
-                              alt={`Imagen ${index + 1} del proyecto ${selectedProject.title}`}
+                              alt={`Galería del proyecto ${selectedProject.title} - Imagen ${index + 1}`}
                               fill
-                              className="object-contain"
+                              className="object-contain rounded-md"
                               unoptimized
                             />
                           </div>
